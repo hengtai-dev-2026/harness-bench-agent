@@ -1,0 +1,962 @@
+[
+  {
+    "id": 0,
+    "ciphertext": "LZW KWUJWL EWWLAFY OADD LSCW HDSUW SL EAVFAYZL FWSJ LZW GDV TJAVYW",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nLZW KWUJWL EWWLAFY OADD LSCW HDSUW SL EAVFAYZL FWSJ LZW GDV TJAVYW",
+    "answer": "THE SECRET MEETING WILL TAKE PLACE AT MIDNIGHT NEAR THE OLD BRIDGE",
+    "method": "Caesar shift +18",
+    "lang": "en"
+  },
+  {
+    "id": 1,
+    "ciphertext": "ZGGZXP GSV VZHGVIM ULIGIVHH ZG WZDM YVULIV GSV VMVNB IVRMULIXVNVMGH ZIIREV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nZGGZXP GSV VZHGVIM ULIGIVHH ZG WZDM YVULIV GSV VMVNB IVRMULIXVNVMGH ZIIREV",
+    "answer": "ATTACK THE EASTERN FORTRESS AT DAWN BEFORE THE ENEMY REINFORCEMENTS ARRIVE",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 2,
+    "ciphertext": "MEP EJKKPI MCPVHRCP JH ARCJPK APIPVME MEP VIFJPIM NVT MCPP JI MEP WVYYPL",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nMEP EJKKPI MCPVHRCP JH ARCJPK APIPVME MEP VIFJPIM NVT MCPP JI MEP WVYYPL",
+    "answer": "THE HIDDEN TREASURE IS BURIED BENEATH THE ANCIENT OAK TREE IN THE VALLEY",
+    "method": "Affine a=5 b=21",
+    "lang": "en"
+  },
+  {
+    "id": 3,
+    "ciphertext": "XUCFDW YXE XQKXQGP MFI TEDFJTO TSQ CJO AQFWW HELPASW TSUK NCPZDLFDT WQLYUR",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nXUCFDW YXE XQKXQGP MFI TEDFJTO TSQ CJO AQFWW HELPASW TSUK NCPZDLFDT WQLYUR",
+    "answer": "SECURE THE MESSAGE AND DESTROY THE KEY AFTER READING THIS IMPORTANT LETTER",
+    "method": "Vigenere key=FQALMS",
+    "lang": "en"
+  },
+  {
+    "id": 4,
+    "ciphertext": "GI AJKT VZJVIDJ TY KVI APIZTDUZU CYHYMY TFZ CVAF ABYLYU EQ OZ YJL KMRN",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nGI AJKT VZJVIDJ TY KVI APIZTDUZU CYHYMY TFZ CVAF ABYLYU EQ OZ YJL KMRN",
+    "answer": "WE MUST RETREAT TO THE MOUNTAINS BEFORE THE ARMY CLOSES IN ON OUR CAMP",
+    "method": "Beaufort key=CMMD",
+    "lang": "en"
+  },
+  {
+    "id": 5,
+    "ciphertext": "TEOREWLCRYHECYTDRESHOGTEOTENASHCUIRILARTENRPEODRTRUHHNRHRPS",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nTEOREWLCRYHECYTDRESHOGTEOTENASHCUIRILARTENRPEODRTRUHHNRHRPS",
+    "answer": "THE COURIER WILL CARRY THE ENCRYPTED ORDERS THROUGH THE NORTHERN PASS",
+    "method": "RailFence rails=2",
+    "lang": "en"
+  },
+  {
+    "id": 6,
+    "ciphertext": "OKKB BHK TPKVB TB BHK BRTXV ABTBXWV MXBH BHK JUNK ANXBITAK TB VWWV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nOKKB BHK TPKVB TB BHK BRTXV ABTBXWV MXBH BHK JUNK ANXBITAK TB VWWV",
+    "answer": "MEET THE AGENT AT THE TRAIN STATION WITH THE BLUE SUITCASE AT NOON",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 7,
+    "ciphertext": "- .... . / ...- .. -.-. - --- .-. -.-- / .-- .. .-.. .-.. / -... . .-.. --- -. --. / - --- / - .... --- ... . / .-- .... --- / .-. . -- .- .. -. / .--. .- - .. . -. - / .- -. -.. / -.- . . .--. / - .... . .. .-. / -.-. --- --- .-..",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n- .... . / ...- .. -.-. - --- .-. -.-- / .-- .. .-.. .-.. / -... . .-.. --- -. --. / - --- / - .... --- ... . / .-- .... --- / .-. . -- .- .. -. / .--. .- - .. . -. - / .- -. -.. / -.- . . .--. / - .... . .. .-. / -.-. --- --- .-..",
+    "answer": "THE VICTORY WILL BELONG TO THOSE WHO REMAIN PATIENT AND KEEP THEIR COOL",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 8,
+    "ciphertext": "BAABA AABAA ABBAB AAABB BAABB AABBB AABAA BAABA BABAA ABBBB ABBBB ABABB ABAAA AABAA BAABA AAAAB BBAAA BAAAB ABAAA BABAB AABAA BAAAB AAAAB ABBBA AAAAA BAABB BABAA ABBAB AAABB AABAA BAAAB BAABB AABBB AABAA AAABA ABBBA BABAB AABAA BAAAB ABBBA AABAB AAABB AAAAA BAAAB ABABA ABBAB AABAA BAABA BAABA BAABB ABBBA ABBAB ABAAA AABBA AABBB BAABB ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBAABA AABAA ABBAB AAABB BAABB AABBB AABAA BAABA BABAA ABBBB ABBBB ABABB ABAAA AABAA BAABA AAAAB BBAAA BAAAB ABAAA BABAB AABAA BAAAB AAAAB ABBBA AAAAA BAABB BABAA ABBAB AAABB AABAA BAAAB BAABB AABBB AABAA AAABA ABBBA BABAB AABAA BAAAB ABBBA AABAB AAABB AAAAA BAAAB ABABA ABBAB AABAA BAABA BAABA BAABB ABBBA ABBAB ABAAA AABBA AABBB BAABB ",
+    "answer": "SEND THE SUPPLIES BY RIVER BOAT UNDER THE COVER OF DARKNESS TONIGHT",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 9,
+    "ciphertext": "VEhFIFBBU1NXT1JEIEZPUiBUSEUgVkFVTFQgSVMgSElEREVOIElOU0lERSBUSEUgRklSU1QgQ0hBUFRFUiBPRiBUSEUgQk9PSw==",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nVEhFIFBBU1NXT1JEIEZPUiBUSEUgVkFVTFQgSVMgSElEREVOIElOU0lERSBUSEUgRklSU1QgQ0hBUFRFUiBPRiBUSEUgQk9PSw==",
+    "answer": "THE PASSWORD FOR THE VAULT IS HIDDEN INSIDE THE FIRST CHAPTER OF THE BOOK",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 10,
+    "ciphertext": "4b454550205448495320494e464f524d4154494f4e20434f4e464944454e5449414c20414e4420444f204e4f54205348415245204954205749544820414e594f4e4520454c5345",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n4b454550205448495320494e464f524d4154494f4e20434f4e464944454e5449414c20414e4420444f204e4f54205348415245204954205749544820414e594f4e4520454c5345",
+    "answer": "KEEP THIS INFORMATION CONFIDENTIAL AND DO NOT SHARE IT WITH ANYONE ELSE",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 11,
+    "ciphertext": "gsv vckolivih wrhxlevivw z olhg xrgb wvvk rm gsv qfmtov zugvi nzmb wzbh",
+    "question": "Decrypt the following classical cipher and give the plaintext.\ngsv vckolivih wrhxlevivw z olhg xrgb wvvk rm gsv qfmtov zugvi nzmb wzbh",
+    "answer": "THE EXPLORERS DISCOVERED A LOST CITY DEEP IN THE JUNGLE AFTER MANY DAYS",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 12,
+    "ciphertext": "AOL ZJPLUAPZAZ DVYRLK AOYVBNO AOL UPNOA AV ZVSCL AOL KPMMPJBSA WYVISLT",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nAOL ZJPLUAPZAZ DVYRLK AOYVBNO AOL UPNOA AV ZVSCL AOL KPMMPJBSA WYVISLT",
+    "answer": "THE SCIENTISTS WORKED THROUGH THE NIGHT TO SOLVE THE DIFFICULT PROBLEM",
+    "method": "Caesar shift +7",
+    "lang": "en"
+  },
+  {
+    "id": 13,
+    "ciphertext": "Z JFRXP YILDM ULC QFNKH LEVI GSV OZAB WLT MVZI GSV JFRVG EROOZTV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nZ JFRXP YILDM ULC QFNKH LEVI GSV OZAB WLT MVZI GSV JFRVG EROOZTV",
+    "answer": "A QUICK BROWN FOX JUMPS OVER THE LAZY DOG NEAR THE QUIET VILLAGE",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 14,
+    "ciphertext": "ZRC MCVCPIL APXCPCX ZRC ZPAAFU ZA RALX ZRCWP FAUWZWAVU EVZWL HEPZRCP VAZWSC",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nZRC MCVCPIL APXCPCX ZRC ZPAAFU ZA RALX ZRCWP FAUWZWAVU EVZWL HEPZRCP VAZWSC",
+    "answer": "THE GENERAL ORDERED THE TROOPS TO HOLD THEIR POSITIONS UNTIL FURTHER NOTICE",
+    "method": "Affine a=5 b=8",
+    "lang": "en"
+  },
+  {
+    "id": 15,
+    "ciphertext": "UKD WZRPBO VMCW DF WGVVP UIRQX WWCTKDW WZNMRVIU MA PQD PFYI GOZWY",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nUKD WZRPBO VMCW DF WGVVP UIRQX WWCTKDW WZNMRVIU MA PQD PFYI GOZWY",
+    "answer": "THE SIGNAL WILL BE THREE SHORT FLASHES FOLLOWED BY ONE LONG FLASH",
+    "method": "Vigenere key=BDZERLC",
+    "lang": "en"
+  },
+  {
+    "id": 16,
+    "ciphertext": "FBK ABVHEV GBTFABM JPNX VSVT JXOQB XF WGPSPSBV FBXH PHO RMV HXKCRU",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nFBK ABVHEV GBTFABM JPNX VSVT JXOQB XF WGPSPSBV FBXH PHO RMV HXKCRU",
+    "answer": "THE SECRET MEETING WILL TAKE PLACE AT MIDNIGHT NEAR THE OLD BRIDGE",
+    "method": "Beaufort key=YIOSFX",
+    "lang": "en"
+  },
+  {
+    "id": 17,
+    "ciphertext": "ATTRABTMFERTKHSEOTSTNEEHEYNOMNRITCEARFRSDWFRENRIRETAVAENEAOEECSE",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nATTRABTMFERTKHSEOTSTNEEHEYNOMNRITCEARFRSDWFRENRIRETAVAENEAOEECSE",
+    "answer": "ATTACK THE EASTERN FORTRESS AT DAWN BEFORE THE ENEMY REINFORCEMENTS ARRIVE",
+    "method": "RailFence rails=4",
+    "lang": "en"
+  },
+  {
+    "id": 18,
+    "ciphertext": "SZW ZUXXWD SAWBNCAW UN TCAUWX TWDWBSZ SZW BDPUWDS FBJ SAWW UD SZW MBVVWO",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nSZW ZUXXWD SAWBNCAW UN TCAUWX TWDWBSZ SZW BDPUWDS FBJ SAWW UD SZW MBVVWO",
+    "answer": "THE HIDDEN TREASURE IS BURIED BENEATH THE ANCIENT OAK TREE IN THE VALLEY",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 19,
+    "ciphertext": "... . -.-. ..- .-. . / - .... . / -- . ... ... .- --. . / .- -. -.. / -.. . ... - .-. --- -.-- / - .... . / -.- . -.-- / .- ..-. - . .-. / .-. . .- -.. .. -. --. / - .... .. ... / .. -- .--. --- .-. - .- -. - / .-.. . - - . .-.",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n... . -.-. ..- .-. . / - .... . / -- . ... ... .- --. . / .- -. -.. / -.. . ... - .-. --- -.-- / - .... . / -.- . -.-- / .- ..-. - . .-. / .-. . .- -.. .. -. --. / - .... .. ... / .. -- .--. --- .-. - .- -. - / .-.. . - - . .-.",
+    "answer": "SECURE THE MESSAGE AND DESTROY THE KEY AFTER READING THIS IMPORTANT LETTER",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 20,
+    "ciphertext": "BABBA AABAA ABBAA BABAA BAABA BAABB BAAAB AABAA BAABB BAAAB AABAA AAAAA BAABB BAABB ABBBA BAABB AABBB AABAA ABBAA ABBBA BABAA ABBAB BAABB AAAAA ABAAA ABBAB BAABA AAAAB AABAA AABAB ABBBA BAAAB AABAA BAABB AABBB AABAA AAAAA BAAAB ABBAA BBAAA AAABA ABABB ABBBA BAABA AABAA BAABA ABAAA ABBAB ABBBA ABBAB ABBBA BABAA BAAAB AAABA AAAAA ABBAA ABBBB ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBABBA AABAA ABBAA BABAA BAABA BAABB BAAAB AABAA BAABB BAAAB AABAA AAAAA BAABB BAABB ABBBA BAABB AABBB AABAA ABBAA ABBBA BABAA ABBAB BAABB AAAAA ABAAA ABBAB BAABA AAAAB AABAA AABAB ABBBA BAAAB AABAA BAABB AABBB AABAA AAAAA BAAAB ABBAA BBAAA AAABA ABABB ABBBA BAABA AABAA BAABA ABAAA ABBAB ABBBA ABBAB ABBBA BABAA BAAAB AAABA AAAAA ABBAA ABBBB ",
+    "answer": "WE MUST RETREAT TO THE MOUNTAINS BEFORE THE ARMY CLOSES IN ON OUR CAMP",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 21,
+    "ciphertext": "VEhFIENPVVJJRVIgV0lMTCBDQVJSWSBUSEUgRU5DUllQVEVEIE9SREVSUyBUSFJPVUdIIFRIRSBOT1JUSEVSTiBQQVNT",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nVEhFIENPVVJJRVIgV0lMTCBDQVJSWSBUSEUgRU5DUllQVEVEIE9SREVSUyBUSFJPVUdIIFRIRSBOT1JUSEVSTiBQQVNT",
+    "answer": "THE COURIER WILL CARRY THE ENCRYPTED ORDERS THROUGH THE NORTHERN PASS",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 22,
+    "ciphertext": "4d45455420544845204147454e542041542054484520545241494e2053544154494f4e20574954482054484520424c5545205355495443415345204154204e4f4f4e",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n4d45455420544845204147454e542041542054484520545241494e2053544154494f4e20574954482054484520424c5545205355495443415345204154204e4f4f4e",
+    "answer": "MEET THE AGENT AT THE TRAIN STATION WITH THE BLUE SUITCASE AT NOON",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 23,
+    "ciphertext": "gsv erxglib droo yvolmt gl gslhv dsl ivnzrm kzgrvmg zmw pvvk gsvri xllo",
+    "question": "Decrypt the following classical cipher and give the plaintext.\ngsv erxglib droo yvolmt gl gslhv dsl ivnzrm kzgrvmg zmw pvvk gsvri xllo",
+    "answer": "THE VICTORY WILL BELONG TO THOSE WHO REMAIN PATIENT AND KEEP THEIR COOL",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 24,
+    "ciphertext": "OAJZ PDA OQLLHEAO XU NERAN XKWP QJZAN PDA YKRAN KB ZWNGJAOO PKJECDP",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nOAJZ PDA OQLLHEAO XU NERAN XKWP QJZAN PDA YKRAN KB ZWNGJAOO PKJECDP",
+    "answer": "SEND THE SUPPLIES BY RIVER BOAT UNDER THE COVER OF DARKNESS TONIGHT",
+    "method": "Caesar shift +22",
+    "lang": "en"
+  },
+  {
+    "id": 25,
+    "ciphertext": "GSV KZHHDLIW ULI GSV EZFOG RH SRWWVM RMHRWV GSV URIHG XSZKGVI LU GSV YLLP",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nGSV KZHHDLIW ULI GSV EZFOG RH SRWWVM RMHRWV GSV URIHG XSZKGVI LU GSV YLLP",
+    "answer": "THE PASSWORD FOR THE VAULT IS HIDDEN INSIDE THE FIRST CHAPTER OF THE BOOK",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 26,
+    "ciphertext": "YKKB TRCI CFVQXUSTCQF OQFVCZKFTCSJ SFZ ZQ FQT IRSXK CT ACTR SFWQFK KJIK",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nYKKB TRCI CFVQXUSTCQF OQFVCZKFTCSJ SFZ ZQ FQT IRSXK CT ACTR SFWQFK KJIK",
+    "answer": "KEEP THIS INFORMATION CONFIDENTIAL AND DO NOT SHARE IT WITH ANYONE ELSE",
+    "method": "Affine a=11 b=18",
+    "lang": "en"
+  },
+  {
+    "id": 27,
+    "ciphertext": "LBI EIHFSRPJM HIDUIZECWX E LZKN GIEQ XIEA AH XHP BORGWW UJTPJ GENJ VUCS",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nLBI EIHFSRPJM HIDUIZECWX E LZKN GIEQ XIEA AH XHP BORGWW UJTPJ GENJ VUCS",
+    "answer": "THE EXPLORERS DISCOVERED A LOST CITY DEEP IN THE JUNGLE AFTER MANY DAYS",
+    "method": "Vigenere key=SUEAL",
+    "lang": "en"
+  },
+  {
+    "id": 28,
+    "ciphertext": "XFG YOEGDXESXY QWZGIH XJVWWKF RJM ZCKJT RC YYZVM TDM NEFLIKQFX XTCPBGE",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nXFG YOEGDXESXY QWZGIH XJVWWKF RJM ZCKJT RC YYZVM TDM NEFLIKQFX XTCPBGE",
+    "answer": "THE SCIENTISTS WORKED THROUGH THE NIGHT TO SOLVE THE DIFFICULT PROBLEM",
+    "method": "Beaufort key=QMKQ",
+    "lang": "en"
+  },
+  {
+    "id": 29,
+    "ciphertext": "ACOOMVHZGRQTLQIKRWFXUPOETEAYONATEUEVLAEUBNJSRLDEHIIG",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nACOOMVHZGRQTLQIKRWFXUPOETEAYONATEUEVLAEUBNJSRLDEHIIG",
+    "answer": "A QUICK BROWN FOX JUMPS OVER THE LAZY DOG NEAR THE QUIET VILLAGE",
+    "method": "RailFence rails=3",
+    "lang": "en"
+  },
+  {
+    "id": 30,
+    "ciphertext": "BXD MDKDVFZ CVTDVDT BXD BVCCWG BC XCZT BXDIV WCGIBICKG NKBIZ LNVBXDV KCBIPD",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBXD MDKDVFZ CVTDVDT BXD BVCCWG BC XCZT BXDIV WCGIBICKG NKBIZ LNVBXDV KCBIPD",
+    "answer": "THE GENERAL ORDERED THE TROOPS TO HOLD THEIR POSITIONS UNTIL FURTHER NOTICE",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 31,
+    "ciphertext": "- .... . / ... .. --. -. .- .-.. / .-- .. .-.. .-.. / -... . / - .... .-. . . / ... .... --- .-. - / ..-. .-.. .- ... .... . ... / ..-. --- .-.. .-.. --- .-- . -.. / -... -.-- / --- -. . / .-.. --- -. --. / ..-. .-.. .- ... ....",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n- .... . / ... .. --. -. .- .-.. / .-- .. .-.. .-.. / -... . / - .... .-. . . / ... .... --- .-. - / ..-. .-.. .- ... .... . ... / ..-. --- .-.. .-.. --- .-- . -.. / -... -.-- / --- -. . / .-.. --- -. --. / ..-. .-.. .- ... ....",
+    "answer": "THE SIGNAL WILL BE THREE SHORT FLASHES FOLLOWED BY ONE LONG FLASH",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 32,
+    "ciphertext": "BAABB AABBB AABAA BAABA AABAA AAABA BAAAB AABAA BAABB ABBAA AABAA AABAA BAABB ABAAA ABBAB AABBA BABBA ABAAA ABABB ABABB BAABB AAAAA ABABA AABAA ABBBB ABABB AAAAA AAABA AABAA AAAAA BAABB ABBAA ABAAA AAABB ABBAB ABAAA AABBA AABBB BAABB ABBAB AABAA AAAAA BAAAB BAABB AABBB AABAA ABBBA ABABB AAABB AAAAB BAAAB ABAAA AAABB AABBA AABAA ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBAABB AABBB AABAA BAABA AABAA AAABA BAAAB AABAA BAABB ABBAA AABAA AABAA BAABB ABAAA ABBAB AABBA BABBA ABAAA ABABB ABABB BAABB AAAAA ABABA AABAA ABBBB ABABB AAAAA AAABA AABAA AAAAA BAABB ABBAA ABAAA AAABB ABBAB ABAAA AABBA AABBB BAABB ABBAB AABAA AAAAA BAAAB BAABB AABBB AABAA ABBBA ABABB AAABB AAAAB BAAAB ABAAA AAABB AABBA AABAA ",
+    "answer": "THE SECRET MEETING WILL TAKE PLACE AT MIDNIGHT NEAR THE OLD BRIDGE",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 33,
+    "ciphertext": "QVRUQUNLIFRIRSBFQVNURVJOIEZPUlRSRVNTIEFUIERBV04gQkVGT1JFIFRIRSBFTkVNWSBSRUlORk9SQ0VNRU5UUyBBUlJJVkU=",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nQVRUQUNLIFRIRSBFQVNURVJOIEZPUlRSRVNTIEFUIERBV04gQkVGT1JFIFRIRSBFTkVNWSBSRUlORk9SQ0VNRU5UUyBBUlJJVkU=",
+    "answer": "ATTACK THE EASTERN FORTRESS AT DAWN BEFORE THE ENEMY REINFORCEMENTS ARRIVE",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 34,
+    "ciphertext": "5448452048494444454e205452454153555245204953204255524945442042454e454154482054484520414e4349454e54204f414b205452454520494e205448452056414c4c4559",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n5448452048494444454e205452454153555245204953204255524945442042454e454154482054484520414e4349454e54204f414b205452454520494e205448452056414c4c4559",
+    "answer": "THE HIDDEN TREASURE IS BURIED BENEATH THE ANCIENT OAK TREE IN THE VALLEY",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 35,
+    "ciphertext": "hvxfiv gsv nvhhztv zmw wvhgilb gsv pvb zugvi ivzwrmt gsrh rnkligzmg ovggvi",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nhvxfiv gsv nvhhztv zmw wvhgilb gsv pvb zugvi ivzwrmt gsrh rnkligzmg ovggvi",
+    "answer": "SECURE THE MESSAGE AND DESTROY THE KEY AFTER READING THIS IMPORTANT LETTER",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 36,
+    "ciphertext": "SA IQOP NAPNAWP PK PDA IKQJPWEJO XABKNA PDA WNIU YHKOAO EJ KJ KQN YWIL",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nSA IQOP NAPNAWP PK PDA IKQJPWEJO XABKNA PDA WNIU YHKOAO EJ KJ KQN YWIL",
+    "answer": "WE MUST RETREAT TO THE MOUNTAINS BEFORE THE ARMY CLOSES IN ON OUR CAMP",
+    "method": "Caesar shift +22",
+    "lang": "en"
+  },
+  {
+    "id": 37,
+    "ciphertext": "GSV XLFIRVI DROO XZIIB GSV VMXIBKGVW LIWVIH GSILFTS GSV MLIGSVIM KZHH",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nGSV XLFIRVI DROO XZIIB GSV VMXIBKGVW LIWVIH GSILFTS GSV MLIGSVIM KZHH",
+    "answer": "THE COURIER WILL CARRY THE ENCRYPTED ORDERS THROUGH THE NORTHERN PASS",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 38,
+    "ciphertext": "CIIN NJI YAILN YN NJI NVYSL ENYNSUL OSNJ NJI HTWI EWSNQYEI YN LUUL",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nCIIN NJI YAILN YN NJI NVYSL ENYNSUL OSNJ NJI HTWI EWSNQYEI YN LUUL",
+    "answer": "MEET THE AGENT AT THE TRAIN STATION WITH THE BLUE SUITCASE AT NOON",
+    "method": "Affine a=9 b=24",
+    "lang": "en"
+  },
+  {
+    "id": 39,
+    "ciphertext": "BCI SCKOSOS EDPI VMGSKA BJ XEIAZ AEI ZZQXCV KEQCMIX XHL FIBJ BCIFL KJSI",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBCI SCKOSOS EDPI VMGSKA BJ XEIAZ AEI ZZQXCV KEQCMIX XHL FIBJ BCIFL KJSI",
+    "answer": "THE VICTORY WILL BELONG TO THOSE WHO REMAIN PATIENT AND KEEP THEIR COOL",
+    "method": "Vigenere key=IVEXU",
+    "lang": "en"
+  },
+  {
+    "id": 40,
+    "ciphertext": "FHRJ OQH MSSIAWIP WN NEMTU DYHE RRJDG SXI FJQAV TS IEVXKHMU OJYWGAE",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nFHRJ OQH MSSIAWIP WN NEMTU DYHE RRJDG SXI FJQAV TS IEVXKHMU OJYWGAE",
+    "answer": "SEND THE SUPPLIES BY RIVER BOAT UNDER THE COVER OF DARKNESS TONIGHT",
+    "method": "Beaufort key=XLEMH",
+    "lang": "en"
+  },
+  {
+    "id": 41,
+    "ciphertext": "TOEHSITBHWRHVSINIFRPEEOESDTAIDIDESARHOPSFRUTDNEHTHOTKAOLETCF",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nTOEHSITBHWRHVSINIFRPEEOESDTAIDIDESARHOPSFRUTDNEHTHOTKAOLETCF",
+    "answer": "THE PASSWORD FOR THE VAULT IS HIDDEN INSIDE THE FIRST CHAPTER OF THE BOOK",
+    "method": "RailFence rails=5",
+    "lang": "en"
+  },
+  {
+    "id": 42,
+    "ciphertext": "IPPA NWJK JMGORYVNJOM DOMGJBPMNJVL VMB BO MON KWVRP JN QJNW VMFOMP PLKP",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nIPPA NWJK JMGORYVNJOM DOMGJBPMNJVL VMB BO MON KWVRP JN QJNW VMFOMP PLKP",
+    "answer": "KEEP THIS INFORMATION CONFIDENTIAL AND DO NOT SHARE IT WITH ANYONE ELSE",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 43,
+    "ciphertext": "- .... . / . -..- .--. .-.. --- .-. . .-. ... / -.. .. ... -.-. --- ...- . .-. . -.. / .- / .-.. --- ... - / -.-. .. - -.-- / -.. . . .--. / .. -. / - .... . / .--- ..- -. --. .-.. . / .- ..-. - . .-. / -- .- -. -.-- / -.. .- -.-- ...",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n- .... . / . -..- .--. .-.. --- .-. . .-. ... / -.. .. ... -.-. --- ...- . .-. . -.. / .- / .-.. --- ... - / -.-. .. - -.-- / -.. . . .--. / .. -. / - .... . / .--- ..- -. --. .-.. . / .- ..-. - . .-. / -- .- -. -.-- / -.. .- -.-- ...",
+    "answer": "THE EXPLORERS DISCOVERED A LOST CITY DEEP IN THE JUNGLE AFTER MANY DAYS",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 44,
+    "ciphertext": "BAABB AABBB AABAA BAABA AAABA ABAAA AABAA ABBAB BAABB ABAAA BAABA BAABB BAABA BABBA ABBBA BAAAB ABABA AABAA AAABB BAABB AABBB BAAAB ABBBA BABAA AABBA AABBB BAABB AABBB AABAA ABBAB ABAAA AABBA AABBB BAABB BAABB ABBBA BAABA ABBBA ABABB BABAB AABAA BAABB AABBB AABAA AAABB ABAAA AABAB AABAB ABAAA AAABA BABAA ABABB BAABB ABBBB BAAAB ABBBA AAAAB ABABB AABAA ABBAA ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBAABB AABBB AABAA BAABA AAABA ABAAA AABAA ABBAB BAABB ABAAA BAABA BAABB BAABA BABBA ABBBA BAAAB ABABA AABAA AAABB BAABB AABBB BAAAB ABBBA BABAA AABBA AABBB BAABB AABBB AABAA ABBAB ABAAA AABBA AABBB BAABB BAABB ABBBA BAABA ABBBA ABABB BABAB AABAA BAABB AABBB AABAA AAABB ABAAA AABAB AABAB ABAAA AAABA BABAA ABABB BAABB ABBBB BAAAB ABBBA AAAAB ABABB AABAA ABBAA ",
+    "answer": "THE SCIENTISTS WORKED THROUGH THE NIGHT TO SOLVE THE DIFFICULT PROBLEM",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 45,
+    "ciphertext": "QSBRVUlDSyBCUk9XTiBGT1ggSlVNUFMgT1ZFUiBUSEUgTEFaWSBET0cgTkVBUiBUSEUgUVVJRVQgVklMTEFHRQ==",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nQSBRVUlDSyBCUk9XTiBGT1ggSlVNUFMgT1ZFUiBUSEUgTEFaWSBET0cgTkVBUiBUSEUgUVVJRVQgVklMTEFHRQ==",
+    "answer": "A QUICK BROWN FOX JUMPS OVER THE LAZY DOG NEAR THE QUIET VILLAGE",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 46,
+    "ciphertext": "5448452047454e4552414c204f524445524544205448452054524f4f505320544f20484f4c4420544845495220504f534954494f4e5320554e54494c2046555254484552204e4f54494345",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n5448452047454e4552414c204f524445524544205448452054524f4f505320544f20484f4c4420544845495220504f534954494f4e5320554e54494c2046555254484552204e4f54494345",
+    "answer": "THE GENERAL ORDERED THE TROOPS TO HOLD THEIR POSITIONS UNTIL FURTHER NOTICE",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 47,
+    "ciphertext": "gsv hrtmzo droo yv gsivv hslig uozhsvh ulooldvw yb lmv olmt uozhs",
+    "question": "Decrypt the following classical cipher and give the plaintext.\ngsv hrtmzo droo yv gsivv hslig uozhsvh ulooldvw yb lmv olmt uozhs",
+    "answer": "THE SIGNAL WILL BE THREE SHORT FLASHES FOLLOWED BY ONE LONG FLASH",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 48,
+    "ciphertext": "NBY MYWLYN GYYNCHA QCFF NUEY JFUWY UN GCXHCABN HYUL NBY IFX VLCXAY",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nNBY MYWLYN GYYNCHA QCFF NUEY JFUWY UN GCXHCABN HYUL NBY IFX VLCXAY",
+    "answer": "THE SECRET MEETING WILL TAKE PLACE AT MIDNIGHT NEAR THE OLD BRIDGE",
+    "method": "Caesar shift +20",
+    "lang": "en"
+  },
+  {
+    "id": 49,
+    "ciphertext": "ZGGZXP GSV VZHGVIM ULIGIVHH ZG WZDM YVULIV GSV VMVNB IVRMULIXVNVMGH ZIIREV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nZGGZXP GSV VZHGVIM ULIGIVHH ZG WZDM YVULIV GSV VMVNB IVRMULIXVNVMGH ZIIREV",
+    "answer": "ATTACK THE EASTERN FORTRESS AT DAWN BEFORE THE ENEMY REINFORCEMENTS ARRIVE",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 50,
+    "ciphertext": "FJK JATTKH FXKUOWXK AO LWXAKT LKHKUFJ FJK UHCAKHF YUI FXKK AH FJK NUZZKM",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nFJK JATTKH FXKUOWXK AO LWXAKT LKHKUFJ FJK UHCAKHF YUI FXKK AH FJK NUZZKM",
+    "answer": "THE HIDDEN TREASURE IS BURIED BENEATH THE ANCIENT OAK TREE IN THE VALLEY",
+    "method": "Affine a=17 b=20",
+    "lang": "en"
+  },
+  {
+    "id": 51,
+    "ciphertext": "FOMXPY AUO WHQMHTO KQB XLFDBRW NOR UOB YZARB BHYXPAQ DKGM PZZYURUUG VOWRYY",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nFOMXPY AUO WHQMHTO KQB XLFDBRW NOR UOB YZARB BHYXPAQ DKGM PZZYURUUG VOWRYY",
+    "answer": "SECURE THE MESSAGE AND DESTROY THE KEY AFTER READING THIS IMPORTANT LETTER",
+    "method": "Vigenere key=NKKDYUH",
+    "lang": "en"
+  },
+  {
+    "id": 52,
+    "ciphertext": "MZ YNQK TDPMGHP KW OBZ YTOQRHAQS GEYWQE KDD IMYJ GSWPEL CU UQ WNR BKVT",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nMZ YNQK TDPMGHP KW OBZ YTOQRHAQS GEYWQE KDD IMYJ GSWPEL CU UQ WNR BKVT",
+    "answer": "WE MUST RETREAT TO THE MOUNTAINS BEFORE THE ARMY CLOSES IN ON OUR CAMP",
+    "method": "Beaufort key=IDKH",
+    "lang": "en"
+  },
+  {
+    "id": 53,
+    "ciphertext": "TOELRHCTRSOTOEAHCUIRILARTENRPEODRTRUHHNRHRPSERWCYEYDEHGETNS",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nTOELRHCTRSOTOEAHCUIRILARTENRPEODRTRUHHNRHRPSERWCYEYDEHGETNS",
+    "answer": "THE COURIER WILL CARRY THE ENCRYPTED ORDERS THROUGH THE NORTHERN PASS",
+    "method": "RailFence rails=3",
+    "lang": "en"
+  },
+  {
+    "id": 54,
+    "ciphertext": "JVVC CRV KGVMC KC CRV CXKBM DCKCBNM WBCR CRV EAYV DYBCSKDV KC MNNM",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nJVVC CRV KGVMC KC CRV CXKBM DCKCBNM WBCR CRV EAYV DYBCSKDV KC MNNM",
+    "answer": "MEET THE AGENT AT THE TRAIN STATION WITH THE BLUE SUITCASE AT NOON",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 55,
+    "ciphertext": "- .... . / ...- .. -.-. - --- .-. -.-- / .-- .. .-.. .-.. / -... . .-.. --- -. --. / - --- / - .... --- ... . / .-- .... --- / .-. . -- .- .. -. / .--. .- - .. . -. - / .- -. -.. / -.- . . .--. / - .... . .. .-. / -.-. --- --- .-..",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n- .... . / ...- .. -.-. - --- .-. -.-- / .-- .. .-.. .-.. / -... . .-.. --- -. --. / - --- / - .... --- ... . / .-- .... --- / .-. . -- .- .. -. / .--. .- - .. . -. - / .- -. -.. / -.- . . .--. / - .... . .. .-. / -.-. --- --- .-..",
+    "answer": "THE VICTORY WILL BELONG TO THOSE WHO REMAIN PATIENT AND KEEP THEIR COOL",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 56,
+    "ciphertext": "BAABA AABAA ABBAB AAABB BAABB AABBB AABAA BAABA BABAA ABBBB ABBBB ABABB ABAAA AABAA BAABA AAAAB BBAAA BAAAB ABAAA BABAB AABAA BAAAB AAAAB ABBBA AAAAA BAABB BABAA ABBAB AAABB AABAA BAAAB BAABB AABBB AABAA AAABA ABBBA BABAB AABAA BAAAB ABBBA AABAB AAABB AAAAA BAAAB ABABA ABBAB AABAA BAABA BAABA BAABB ABBBA ABBAB ABAAA AABBA AABBB BAABB ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBAABA AABAA ABBAB AAABB BAABB AABBB AABAA BAABA BABAA ABBBB ABBBB ABABB ABAAA AABAA BAABA AAAAB BBAAA BAAAB ABAAA BABAB AABAA BAAAB AAAAB ABBBA AAAAA BAABB BABAA ABBAB AAABB AABAA BAAAB BAABB AABBB AABAA AAABA ABBBA BABAB AABAA BAAAB ABBBA AABAB AAABB AAAAA BAAAB ABABA ABBAB AABAA BAABA BAABA BAABB ABBBA ABBAB ABAAA AABBA AABBB BAABB ",
+    "answer": "SEND THE SUPPLIES BY RIVER BOAT UNDER THE COVER OF DARKNESS TONIGHT",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 57,
+    "ciphertext": "VEhFIFBBU1NXT1JEIEZPUiBUSEUgVkFVTFQgSVMgSElEREVOIElOU0lERSBUSEUgRklSU1QgQ0hBUFRFUiBPRiBUSEUgQk9PSw==",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nVEhFIFBBU1NXT1JEIEZPUiBUSEUgVkFVTFQgSVMgSElEREVOIElOU0lERSBUSEUgRklSU1QgQ0hBUFRFUiBPRiBUSEUgQk9PSw==",
+    "answer": "THE PASSWORD FOR THE VAULT IS HIDDEN INSIDE THE FIRST CHAPTER OF THE BOOK",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 58,
+    "ciphertext": "4b454550205448495320494e464f524d4154494f4e20434f4e464944454e5449414c20414e4420444f204e4f54205348415245204954205749544820414e594f4e4520454c5345",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n4b454550205448495320494e464f524d4154494f4e20434f4e464944454e5449414c20414e4420444f204e4f54205348415245204954205749544820414e594f4e4520454c5345",
+    "answer": "KEEP THIS INFORMATION CONFIDENTIAL AND DO NOT SHARE IT WITH ANYONE ELSE",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 59,
+    "ciphertext": "gsv vckolivih wrhxlevivw z olhg xrgb wvvk rm gsv qfmtov zugvi nzmb wzbh",
+    "question": "Decrypt the following classical cipher and give the plaintext.\ngsv vckolivih wrhxlevivw z olhg xrgb wvvk rm gsv qfmtov zugvi nzmb wzbh",
+    "answer": "THE EXPLORERS DISCOVERED A LOST CITY DEEP IN THE JUNGLE AFTER MANY DAYS",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 60,
+    "ciphertext": "AOL ZJPLUAPZAZ DVYRLK AOYVBNO AOL UPNOA AV ZVSCL AOL KPMMPJBSA WYVISLT",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nAOL ZJPLUAPZAZ DVYRLK AOYVBNO AOL UPNOA AV ZVSCL AOL KPMMPJBSA WYVISLT",
+    "answer": "THE SCIENTISTS WORKED THROUGH THE NIGHT TO SOLVE THE DIFFICULT PROBLEM",
+    "method": "Caesar shift +7",
+    "lang": "en"
+  },
+  {
+    "id": 61,
+    "ciphertext": "Z JFRXP YILDM ULC QFNKH LEVI GSV OZAB WLT MVZI GSV JFRVG EROOZTV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nZ JFRXP YILDM ULC QFNKH LEVI GSV OZAB WLT MVZI GSV JFRVG EROOZTV",
+    "answer": "A QUICK BROWN FOX JUMPS OVER THE LAZY DOG NEAR THE QUIET VILLAGE",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 62,
+    "ciphertext": "JVY WYPYLCR OLZYLYZ JVY JLOONK JO VORZ JVYUL NOKUJUOPK IPJUR XILJVYL POJUAY",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nJVY WYPYLCR OLZYLYZ JVY JLOONK JO VORZ JVYUL NOKUJUOPK IPJUR XILJVYL POJUAY",
+    "answer": "THE GENERAL ORDERED THE TROOPS TO HOLD THEIR POSITIONS UNTIL FURTHER NOTICE",
+    "method": "Affine a=25 b=2",
+    "lang": "en"
+  },
+  {
+    "id": 63,
+    "ciphertext": "KZR OGPESY SGUC TR PFAVW FDMAK XYWQQVK SKJUFORZ ZH FFR HMWX XYWQQ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nKZR OGPESY SGUC TR PFAVW FDMAK XYWQQVK SKJUFORZ ZH FFR HMWX XYWQQ",
+    "answer": "THE SIGNAL WILL BE THREE SHORT FLASHES FOLLOWED BY ONE LONG FLASH",
+    "method": "Vigenere key=RSNWYJ",
+    "lang": "en"
+  },
+  {
+    "id": 64,
+    "ciphertext": "CDC QKTTCP CRGNABP OYXD CKWE ZKKEE OC YYFBNEZP BRKP PHR WVF NECDCK",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nCDC QKTTCP CRGNABP OYXD CKWE ZKKEE OC YYFBNEZP BRKP PHR WVF NECDCK",
+    "answer": "THE SECRET MEETING WILL TAKE PLACE AT MIDNIGHT NEAR THE OLD BRIDGE",
+    "method": "Beaufort key=VKGIO",
+    "lang": "en"
+  },
+  {
+    "id": 65,
+    "ciphertext": "ATCTEATRFRRSADWBFRTENMRIFREETARVTAKHESENOTESTANEOEHEEYENOCMNSRIE",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nATCTEATRFRRSADWBFRTENMRIFREETARVTAKHESENOTESTANEOEHEEYENOCMNSRIE",
+    "answer": "ATTACK THE EASTERN FORTRESS AT DAWN BEFORE THE ENEMY REINFORCEMENTS ARRIVE",
+    "method": "RailFence rails=2",
+    "lang": "en"
+  },
+  {
+    "id": 66,
+    "ciphertext": "XNC NJPPCG XDCUEODC JE HODJCP HCGCUXN XNC UGIJCGX FUV XDCC JG XNC SUBBCA",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nXNC NJPPCG XDCUEODC JE HODJCP HCGCUXN XNC UGIJCGX FUV XDCC JG XNC SUBBCA",
+    "answer": "THE HIDDEN TREASURE IS BURIED BENEATH THE ANCIENT OAK TREE IN THE VALLEY",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 67,
+    "ciphertext": "... . -.-. ..- .-. . / - .... . / -- . ... ... .- --. . / .- -. -.. / -.. . ... - .-. --- -.-- / - .... . / -.- . -.-- / .- ..-. - . .-. / .-. . .- -.. .. -. --. / - .... .. ... / .. -- .--. --- .-. - .- -. - / .-.. . - - . .-.",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n... . -.-. ..- .-. . / - .... . / -- . ... ... .- --. . / .- -. -.. / -.. . ... - .-. --- -.-- / - .... . / -.- . -.-- / .- ..-. - . .-. / .-. . .- -.. .. -. --. / - .... .. ... / .. -- .--. --- .-. - .- -. - / .-.. . - - . .-.",
+    "answer": "SECURE THE MESSAGE AND DESTROY THE KEY AFTER READING THIS IMPORTANT LETTER",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 68,
+    "ciphertext": "BABBA AABAA ABBAA BABAA BAABA BAABB BAAAB AABAA BAABB BAAAB AABAA AAAAA BAABB BAABB ABBBA BAABB AABBB AABAA ABBAA ABBBA BABAA ABBAB BAABB AAAAA ABAAA ABBAB BAABA AAAAB AABAA AABAB ABBBA BAAAB AABAA BAABB AABBB AABAA AAAAA BAAAB ABBAA BBAAA AAABA ABABB ABBBA BAABA AABAA BAABA ABAAA ABBAB ABBBA ABBAB ABBBA BABAA BAAAB AAABA AAAAA ABBAA ABBBB ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBABBA AABAA ABBAA BABAA BAABA BAABB BAAAB AABAA BAABB BAAAB AABAA AAAAA BAABB BAABB ABBBA BAABB AABBB AABAA ABBAA ABBBA BABAA ABBAB BAABB AAAAA ABAAA ABBAB BAABA AAAAB AABAA AABAB ABBBA BAAAB AABAA BAABB AABBB AABAA AAAAA BAAAB ABBAA BBAAA AAABA ABABB ABBBA BAABA AABAA BAABA ABAAA ABBAB ABBBA ABBAB ABBBA BABAA BAAAB AAABA AAAAA ABBAA ABBBB ",
+    "answer": "WE MUST RETREAT TO THE MOUNTAINS BEFORE THE ARMY CLOSES IN ON OUR CAMP",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 69,
+    "ciphertext": "VEhFIENPVVJJRVIgV0lMTCBDQVJSWSBUSEUgRU5DUllQVEVEIE9SREVSUyBUSFJPVUdIIFRIRSBOT1JUSEVSTiBQQVNT",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nVEhFIENPVVJJRVIgV0lMTCBDQVJSWSBUSEUgRU5DUllQVEVEIE9SREVSUyBUSFJPVUdIIFRIRSBOT1JUSEVSTiBQQVNT",
+    "answer": "THE COURIER WILL CARRY THE ENCRYPTED ORDERS THROUGH THE NORTHERN PASS",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 70,
+    "ciphertext": "4d45455420544845204147454e542041542054484520545241494e2053544154494f4e20574954482054484520424c5545205355495443415345204154204e4f4f4e",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n4d45455420544845204147454e542041542054484520545241494e2053544154494f4e20574954482054484520424c5545205355495443415345204154204e4f4f4e",
+    "answer": "MEET THE AGENT AT THE TRAIN STATION WITH THE BLUE SUITCASE AT NOON",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 71,
+    "ciphertext": "gsv erxglib droo yvolmt gl gslhv dsl ivnzrm kzgrvmg zmw pvvk gsvri xllo",
+    "question": "Decrypt the following classical cipher and give the plaintext.\ngsv erxglib droo yvolmt gl gslhv dsl ivnzrm kzgrvmg zmw pvvk gsvri xllo",
+    "answer": "THE VICTORY WILL BELONG TO THOSE WHO REMAIN PATIENT AND KEEP THEIR COOL",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 72,
+    "ciphertext": "DPYO ESP DFAAWTPD MJ CTGPC MZLE FYOPC ESP NZGPC ZQ OLCVYPDD EZYTRSE",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nDPYO ESP DFAAWTPD MJ CTGPC MZLE FYOPC ESP NZGPC ZQ OLCVYPDD EZYTRSE",
+    "answer": "SEND THE SUPPLIES BY RIVER BOAT UNDER THE COVER OF DARKNESS TONIGHT",
+    "method": "Caesar shift +11",
+    "lang": "en"
+  },
+  {
+    "id": 73,
+    "ciphertext": "GSV KZHHDLIW ULI GSV EZFOG RH SRWWVM RMHRWV GSV URIHG XSZKGVI LU GSV YLLP",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nGSV KZHHDLIW ULI GSV EZFOG RH SRWWVM RMHRWV GSV URIHG XSZKGVI LU GSV YLLP",
+    "answer": "THE PASSWORD FOR THE VAULT IS HIDDEN INSIDE THE FIRST CHAPTER OF THE BOOK",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 74,
+    "ciphertext": "THHQ YAPJ PMWBUXZYPBM DBMWPSHMYPZI ZMS SB MBY JAZUH PY RPYA ZMVBMH HIJH",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nTHHQ YAPJ PMWBUXZYPBM DBMWPSHMYPZI ZMS SB MBY JAZUH PY RPYA ZMVBMH HIJH",
+    "answer": "KEEP THIS INFORMATION CONFIDENTIAL AND DO NOT SHARE IT WITH ANYONE ELSE",
+    "method": "Affine a=15 b=25",
+    "lang": "en"
+  },
+  {
+    "id": 75,
+    "ciphertext": "TLV ALYOOVVNG MLSGFRSAHD E CKGC FIXP ZSNS IR KDS SXNKCA OOWEV DWBH GACJ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nTLV ALYOOVVNG MLSGFRSAHD E CKGC FIXP ZSNS IR KDS SXNKCA OOWEV DWBH GACJ",
+    "answer": "THE EXPLORERS DISCOVERED A LOST CITY DEEP IN THE JUNGLE AFTER MANY DAYS",
+    "method": "Vigenere key=AERWOJD",
+    "lang": "en"
+  },
+  {
+    "id": 76,
+    "ciphertext": "PBZ DNAEQCHQPL ZBRYZS WBRPBJB PWR CACWC WU QPKUE PWR MADYNNOXK GYUHSRD",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nPBZ DNAEQCHQPL ZBRYZS WBRPBJB PWR CACWC WU QPKUE PWR MADYNNOXK GYUHSRD",
+    "answer": "THE SCIENTISTS WORKED THROUGH THE NIGHT TO SOLVE THE DIFFICULT PROBLEM",
+    "method": "Beaufort key=IIDVP",
+    "lang": "en"
+  },
+  {
+    "id": 77,
+    "ciphertext": "AUCBONOJMSVRHLZDGERHQITILGQIKRWFXUPOETEAYONATEUEVLAE",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nAUCBONOJMSVRHLZDGERHQITILGQIKRWFXUPOETEAYONATEUEVLAE",
+    "answer": "A QUICK BROWN FOX JUMPS OVER THE LAZY DOG NEAR THE QUIET VILLAGE",
+    "method": "RailFence rails=2",
+    "lang": "en"
+  },
+  {
+    "id": 78,
+    "ciphertext": "BPN HNGNSDC ZSENSNE BPN BSZZQA BZ PZCE BPNOS QZAOBOZGA IGBOC YISBPNS GZBOLN",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBPN HNGNSDC ZSENSNE BPN BSZZQA BZ PZCE BPNOS QZAOBOZGA IGBOC YISBPNS GZBOLN",
+    "answer": "THE GENERAL ORDERED THE TROOPS TO HOLD THEIR POSITIONS UNTIL FURTHER NOTICE",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 79,
+    "ciphertext": "- .... . / ... .. --. -. .- .-.. / .-- .. .-.. .-.. / -... . / - .... .-. . . / ... .... --- .-. - / ..-. .-.. .- ... .... . ... / ..-. --- .-.. .-.. --- .-- . -.. / -... -.-- / --- -. . / .-.. --- -. --. / ..-. .-.. .- ... ....",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n- .... . / ... .. --. -. .- .-.. / .-- .. .-.. .-.. / -... . / - .... .-. . . / ... .... --- .-. - / ..-. .-.. .- ... .... . ... / ..-. --- .-.. .-.. --- .-- . -.. / -... -.-- / --- -. . / .-.. --- -. --. / ..-. .-.. .- ... ....",
+    "answer": "THE SIGNAL WILL BE THREE SHORT FLASHES FOLLOWED BY ONE LONG FLASH",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 80,
+    "ciphertext": "BAABB AABBB AABAA BAABA AABAA AAABA BAAAB AABAA BAABB ABBAA AABAA AABAA BAABB ABAAA ABBAB AABBA BABBA ABAAA ABABB ABABB BAABB AAAAA ABABA AABAA ABBBB ABABB AAAAA AAABA AABAA AAAAA BAABB ABBAA ABAAA AAABB ABBAB ABAAA AABBA AABBB BAABB ABBAB AABAA AAAAA BAAAB BAABB AABBB AABAA ABBBA ABABB AAABB AAAAB BAAAB ABAAA AAABB AABBA AABAA ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBAABB AABBB AABAA BAABA AABAA AAABA BAAAB AABAA BAABB ABBAA AABAA AABAA BAABB ABAAA ABBAB AABBA BABBA ABAAA ABABB ABABB BAABB AAAAA ABABA AABAA ABBBB ABABB AAAAA AAABA AABAA AAAAA BAABB ABBAA ABAAA AAABB ABBAB ABAAA AABBA AABBB BAABB ABBAB AABAA AAAAA BAAAB BAABB AABBB AABAA ABBBA ABABB AAABB AAAAB BAAAB ABAAA AAABB AABBA AABAA ",
+    "answer": "THE SECRET MEETING WILL TAKE PLACE AT MIDNIGHT NEAR THE OLD BRIDGE",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 81,
+    "ciphertext": "QVRUQUNLIFRIRSBFQVNURVJOIEZPUlRSRVNTIEFUIERBV04gQkVGT1JFIFRIRSBFTkVNWSBSRUlORk9SQ0VNRU5UUyBBUlJJVkU=",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nQVRUQUNLIFRIRSBFQVNURVJOIEZPUlRSRVNTIEFUIERBV04gQkVGT1JFIFRIRSBFTkVNWSBSRUlORk9SQ0VNRU5UUyBBUlJJVkU=",
+    "answer": "ATTACK THE EASTERN FORTRESS AT DAWN BEFORE THE ENEMY REINFORCEMENTS ARRIVE",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 82,
+    "ciphertext": "5448452048494444454e205452454153555245204953204255524945442042454e454154482054484520414e4349454e54204f414b205452454520494e205448452056414c4c4559",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n5448452048494444454e205452454153555245204953204255524945442042454e454154482054484520414e4349454e54204f414b205452454520494e205448452056414c4c4559",
+    "answer": "THE HIDDEN TREASURE IS BURIED BENEATH THE ANCIENT OAK TREE IN THE VALLEY",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 83,
+    "ciphertext": "hvxfiv gsv nvhhztv zmw wvhgilb gsv pvb zugvi ivzwrmt gsrh rnkligzmg ovggvi",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nhvxfiv gsv nvhhztv zmw wvhgilb gsv pvb zugvi ivzwrmt gsrh rnkligzmg ovggvi",
+    "answer": "SECURE THE MESSAGE AND DESTROY THE KEY AFTER READING THIS IMPORTANT LETTER",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 84,
+    "ciphertext": "FN VDBC ANCANJC CX CQN VXDWCJRWB KNOXAN CQN JAVH LUXBNB RW XW XDA LJVY",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nFN VDBC ANCANJC CX CQN VXDWCJRWB KNOXAN CQN JAVH LUXBNB RW XW XDA LJVY",
+    "answer": "WE MUST RETREAT TO THE MOUNTAINS BEFORE THE ARMY CLOSES IN ON OUR CAMP",
+    "method": "Caesar shift +9",
+    "lang": "en"
+  },
+  {
+    "id": 85,
+    "ciphertext": "GSV XLFIRVI DROO XZIIB GSV VMXIBKGVW LIWVIH GSILFTS GSV MLIGSVIM KZHH",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nGSV XLFIRVI DROO XZIIB GSV VMXIBKGVW LIWVIH GSILFTS GSV MLIGSVIM KZHH",
+    "answer": "THE COURIER WILL CARRY THE ENCRYPTED ORDERS THROUGH THE NORTHERN PASS",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 86,
+    "ciphertext": "GIIB BRI WOIJB WB BRI BVWUJ YBWBUMJ KUBR BRI ZDEI YEUBCWYI WB JMMJ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nGIIB BRI WOIJB WB BRI BVWUJ YBWBUMJ KUBR BRI ZDEI YEUBCWYI WB JMMJ",
+    "answer": "MEET THE AGENT AT THE TRAIN STATION WITH THE BLUE SUITCASE AT NOON",
+    "method": "Affine a=3 b=22",
+    "lang": "en"
+  },
+  {
+    "id": 87,
+    "ciphertext": "IWJ BPVIDWE DBAA GKSHCV YU AADHJ COH GTRGPG EPYOLGI PSJ RXTE YNLBG RTUS",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nIWJ BPVIDWE DBAA GKSHCV YU AADHJ COH GTRGPG EPYOLGI PSJ RXTE YNLBG RTUS",
+    "answer": "THE VICTORY WILL BELONG TO THOSE WHO REMAIN PATIENT AND KEEP THEIR COOL",
+    "method": "Vigenere key=PPFGHT",
+    "lang": "en"
+  },
+  {
+    "id": 88,
+    "ciphertext": "VTVK EBJ FOYIXFTQ MZ RFCEW WUNE OAUEW EBJ VUSTR ZS FNGYATQV EUAPCGE",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nVTVK EBJ FOYIXFTQ MZ RFCEW WUNE OAUEW EBJ VUSTR ZS FNGYATQV EUAPCGE",
+    "answer": "SEND THE SUPPLIES BY RIVER BOAT UNDER THE COVER OF DARKNESS TONIGHT",
+    "method": "Beaufort key=NXI",
+    "lang": "en"
+  },
+  {
+    "id": 89,
+    "ciphertext": "TAOOELHESTICTFBHPSWRFRHVUTSIDNNIEHFRTHPEOTEOKESDTAIDIDESARHO",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nTAOOELHESTICTFBHPSWRFRHVUTSIDNNIEHFRTHPEOTEOKESDTAIDIDESARHO",
+    "answer": "THE PASSWORD FOR THE VAULT IS HIDDEN INSIDE THE FIRST CHAPTER OF THE BOOK",
+    "method": "RailFence rails=3",
+    "lang": "en"
+  },
+  {
+    "id": 90,
+    "ciphertext": "PGGM NUWQ WOTKRLYNWKO JKOTWFGONWYZ YOF FK OKN QUYRG WN XWNU YOVKOG GZQG",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nPGGM NUWQ WOTKRLYNWKO JKOTWFGONWYZ YOF FK OKN QUYRG WN XWNU YOVKOG GZQG",
+    "answer": "KEEP THIS INFORMATION CONFIDENTIAL AND DO NOT SHARE IT WITH ANYONE ELSE",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 91,
+    "ciphertext": "- .... . / . -..- .--. .-.. --- .-. . .-. ... / -.. .. ... -.-. --- ...- . .-. . -.. / .- / .-.. --- ... - / -.-. .. - -.-- / -.. . . .--. / .. -. / - .... . / .--- ..- -. --. .-.. . / .- ..-. - . .-. / -- .- -. -.-- / -.. .- -.-- ...",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n- .... . / . -..- .--. .-.. --- .-. . .-. ... / -.. .. ... -.-. --- ...- . .-. . -.. / .- / .-.. --- ... - / -.-. .. - -.-- / -.. . . .--. / .. -. / - .... . / .--- ..- -. --. .-.. . / .- ..-. - . .-. / -- .- -. -.-- / -.. .- -.-- ...",
+    "answer": "THE EXPLORERS DISCOVERED A LOST CITY DEEP IN THE JUNGLE AFTER MANY DAYS",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 92,
+    "ciphertext": "BAABB AABBB AABAA BAABA AAABA ABAAA AABAA ABBAB BAABB ABAAA BAABA BAABB BAABA BABBA ABBBA BAAAB ABABA AABAA AAABB BAABB AABBB BAAAB ABBBA BABAA AABBA AABBB BAABB AABBB AABAA ABBAB ABAAA AABBA AABBB BAABB BAABB ABBBA BAABA ABBBA ABABB BABAB AABAA BAABB AABBB AABAA AAABB ABAAA AABAB AABAB ABAAA AAABA BABAA ABABB BAABB ABBBB BAAAB ABBBA AAAAB ABABB AABAA ABBAA ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBAABB AABBB AABAA BAABA AAABA ABAAA AABAA ABBAB BAABB ABAAA BAABA BAABB BAABA BABBA ABBBA BAAAB ABABA AABAA AAABB BAABB AABBB BAAAB ABBBA BABAA AABBA AABBB BAABB AABBB AABAA ABBAB ABAAA AABBA AABBB BAABB BAABB ABBBA BAABA ABBBA ABABB BABAB AABAA BAABB AABBB AABAA AAABB ABAAA AABAB AABAB ABAAA AAABA BABAA ABABB BAABB ABBBB BAAAB ABBBA AAAAB ABABB AABAA ABBAA ",
+    "answer": "THE SCIENTISTS WORKED THROUGH THE NIGHT TO SOLVE THE DIFFICULT PROBLEM",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 93,
+    "ciphertext": "QSBRVUlDSyBCUk9XTiBGT1ggSlVNUFMgT1ZFUiBUSEUgTEFaWSBET0cgTkVBUiBUSEUgUVVJRVQgVklMTEFHRQ==",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nQSBRVUlDSyBCUk9XTiBGT1ggSlVNUFMgT1ZFUiBUSEUgTEFaWSBET0cgTkVBUiBUSEUgUVVJRVQgVklMTEFHRQ==",
+    "answer": "A QUICK BROWN FOX JUMPS OVER THE LAZY DOG NEAR THE QUIET VILLAGE",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 94,
+    "ciphertext": "5448452047454e4552414c204f524445524544205448452054524f4f505320544f20484f4c4420544845495220504f534954494f4e5320554e54494c2046555254484552204e4f54494345",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n5448452047454e4552414c204f524445524544205448452054524f4f505320544f20484f4c4420544845495220504f534954494f4e5320554e54494c2046555254484552204e4f54494345",
+    "answer": "THE GENERAL ORDERED THE TROOPS TO HOLD THEIR POSITIONS UNTIL FURTHER NOTICE",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 95,
+    "ciphertext": "gsv hrtmzo droo yv gsivv hslig uozhsvh ulooldvw yb lmv olmt uozhs",
+    "question": "Decrypt the following classical cipher and give the plaintext.\ngsv hrtmzo droo yv gsivv hslig uozhsvh ulooldvw yb lmv olmt uozhs",
+    "answer": "THE SIGNAL WILL BE THREE SHORT FLASHES FOLLOWED BY ONE LONG FLASH",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 96,
+    "ciphertext": "DRO COMBOD WOODSXQ GSVV DKUO ZVKMO KD WSNXSQRD XOKB DRO YVN LBSNQO",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nDRO COMBOD WOODSXQ GSVV DKUO ZVKMO KD WSNXSQRD XOKB DRO YVN LBSNQO",
+    "answer": "THE SECRET MEETING WILL TAKE PLACE AT MIDNIGHT NEAR THE OLD BRIDGE",
+    "method": "Caesar shift +10",
+    "lang": "en"
+  },
+  {
+    "id": 97,
+    "ciphertext": "ZGGZXP GSV VZHGVIM ULIGIVHH ZG WZDM YVULIV GSV VMVNB IVRMULIXVNVMGH ZIIREV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nZGGZXP GSV VZHGVIM ULIGIVHH ZG WZDM YVULIV GSV VMVNB IVRMULIXVNVMGH ZIIREV",
+    "answer": "ATTACK THE EASTERN FORTRESS AT DAWN BEFORE THE ENEMY REINFORCEMENTS ARRIVE",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 98,
+    "ciphertext": "EYD YFWWDO EQDBXLQD FX ILQFDW IDODBEY EYD BOPFDOE VBT EQDD FO EYD SBAADN",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nEYD YFWWDO EQDBXLQD FX ILQFDW IDODBEY EYD BOPFDOE VBT EQDD FO EYD SBAADN",
+    "answer": "THE HIDDEN TREASURE IS BURIED BENEATH THE ANCIENT OAK TREE IN THE VALLEY",
+    "method": "Affine a=7 b=1",
+    "lang": "en"
+  },
+  {
+    "id": 99,
+    "ciphertext": "DIKDCI BQP QMBDEON LRL MPWBAZC BQP OMH LJBNC VMJOMVP ELQB TQXXCXIWE PMCEIZ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nDIKDCI BQP QMBDEON LRL MPWBAZC BQP OMH LJBNC VMJOMVP ELQB TQXXCXIWE PMCEIZ",
+    "answer": "SECURE THE MESSAGE AND DESTROY THE KEY AFTER READING THIS IMPORTANT LETTER",
+    "method": "Vigenere key=LEIJ",
+    "lang": "en"
+  },
+  {
+    "id": 100,
+    "ciphertext": "IY SKKL NYLNYEL JQ LVA SOKRJEWPM DYZQLA LVA ELSG ATQKAM UR QP QKL CEQP",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nIY SKKL NYLNYEL JQ LVA SOKRJEWPM DYZQLA LVA ELSG ATQKAM UR QP QKL CEQP",
+    "answer": "WE MUST RETREAT TO THE MOUNTAINS BEFORE THE ARMY CLOSES IN ON OUR CAMP",
+    "method": "Beaufort key=ECE",
+    "lang": "en"
+  },
+  {
+    "id": 101,
+    "ciphertext": "TEOREWLCRYHECYTDRESHOGTEOTENASHCUIRILARTENRPEODRTRUHHNRHRPS",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nTEOREWLCRYHECYTDRESHOGTEOTENASHCUIRILARTENRPEODRTRUHHNRHRPS",
+    "answer": "THE COURIER WILL CARRY THE ENCRYPTED ORDERS THROUGH THE NORTHERN PASS",
+    "method": "RailFence rails=2",
+    "lang": "en"
+  },
+  {
+    "id": 102,
+    "ciphertext": "ILLX XFL AOLKX AX XFL XRAJK DXAXJMK PJXF XFL VCSL DSJXUADL AX KMMK",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nILLX XFL AOLKX AX XFL XRAJK DXAXJMK PJXF XFL VCSL DSJXUADL AX KMMK",
+    "answer": "MEET THE AGENT AT THE TRAIN STATION WITH THE BLUE SUITCASE AT NOON",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 103,
+    "ciphertext": "- .... . / ...- .. -.-. - --- .-. -.-- / .-- .. .-.. .-.. / -... . .-.. --- -. --. / - --- / - .... --- ... . / .-- .... --- / .-. . -- .- .. -. / .--. .- - .. . -. - / .- -. -.. / -.- . . .--. / - .... . .. .-. / -.-. --- --- .-..",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n- .... . / ...- .. -.-. - --- .-. -.-- / .-- .. .-.. .-.. / -... . .-.. --- -. --. / - --- / - .... --- ... . / .-- .... --- / .-. . -- .- .. -. / .--. .- - .. . -. - / .- -. -.. / -.- . . .--. / - .... . .. .-. / -.-. --- --- .-..",
+    "answer": "THE VICTORY WILL BELONG TO THOSE WHO REMAIN PATIENT AND KEEP THEIR COOL",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 104,
+    "ciphertext": "BAABA AABAA ABBAB AAABB BAABB AABBB AABAA BAABA BABAA ABBBB ABBBB ABABB ABAAA AABAA BAABA AAAAB BBAAA BAAAB ABAAA BABAB AABAA BAAAB AAAAB ABBBA AAAAA BAABB BABAA ABBAB AAABB AABAA BAAAB BAABB AABBB AABAA AAABA ABBBA BABAB AABAA BAAAB ABBBA AABAB AAABB AAAAA BAAAB ABABA ABBAB AABAA BAABA BAABA BAABB ABBBA ABBAB ABAAA AABBA AABBB BAABB ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBAABA AABAA ABBAB AAABB BAABB AABBB AABAA BAABA BABAA ABBBB ABBBB ABABB ABAAA AABAA BAABA AAAAB BBAAA BAAAB ABAAA BABAB AABAA BAAAB AAAAB ABBBA AAAAA BAABB BABAA ABBAB AAABB AABAA BAAAB BAABB AABBB AABAA AAABA ABBBA BABAB AABAA BAAAB ABBBA AABAB AAABB AAAAA BAAAB ABABA ABBAB AABAA BAABA BAABA BAABB ABBBA ABBAB ABAAA AABBA AABBB BAABB ",
+    "answer": "SEND THE SUPPLIES BY RIVER BOAT UNDER THE COVER OF DARKNESS TONIGHT",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 105,
+    "ciphertext": "VEhFIFBBU1NXT1JEIEZPUiBUSEUgVkFVTFQgSVMgSElEREVOIElOU0lERSBUSEUgRklSU1QgQ0hBUFRFUiBPRiBUSEUgQk9PSw==",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nVEhFIFBBU1NXT1JEIEZPUiBUSEUgVkFVTFQgSVMgSElEREVOIElOU0lERSBUSEUgRklSU1QgQ0hBUFRFUiBPRiBUSEUgQk9PSw==",
+    "answer": "THE PASSWORD FOR THE VAULT IS HIDDEN INSIDE THE FIRST CHAPTER OF THE BOOK",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 106,
+    "ciphertext": "4b454550205448495320494e464f524d4154494f4e20434f4e464944454e5449414c20414e4420444f204e4f54205348415245204954205749544820414e594f4e4520454c5345",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n4b454550205448495320494e464f524d4154494f4e20434f4e464944454e5449414c20414e4420444f204e4f54205348415245204954205749544820414e594f4e4520454c5345",
+    "answer": "KEEP THIS INFORMATION CONFIDENTIAL AND DO NOT SHARE IT WITH ANYONE ELSE",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 107,
+    "ciphertext": "gsv vckolivih wrhxlevivw z olhg xrgb wvvk rm gsv qfmtov zugvi nzmb wzbh",
+    "question": "Decrypt the following classical cipher and give the plaintext.\ngsv vckolivih wrhxlevivw z olhg xrgb wvvk rm gsv qfmtov zugvi nzmb wzbh",
+    "answer": "THE EXPLORERS DISCOVERED A LOST CITY DEEP IN THE JUNGLE AFTER MANY DAYS",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  },
+  {
+    "id": 108,
+    "ciphertext": "JXU ISYUDJYIJI MEHAUT JXHEKWX JXU DYWXJ JE IEBLU JXU TYVVYSKBJ FHERBUC",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nJXU ISYUDJYIJI MEHAUT JXHEKWX JXU DYWXJ JE IEBLU JXU TYVVYSKBJ FHERBUC",
+    "answer": "THE SCIENTISTS WORKED THROUGH THE NIGHT TO SOLVE THE DIFFICULT PROBLEM",
+    "method": "Caesar shift +16",
+    "lang": "en"
+  },
+  {
+    "id": 109,
+    "ciphertext": "Z JFRXP YILDM ULC QFNKH LEVI GSV OZAB WLT MVZI GSV JFRVG EROOZTV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nZ JFRXP YILDM ULC QFNKH LEVI GSV OZAB WLT MVZI GSV JFRVG EROOZTV",
+    "answer": "A QUICK BROWN FOX JUMPS OVER THE LAZY DOG NEAR THE QUIET VILLAGE",
+    "method": "Atbash",
+    "lang": "en"
+  },
+  {
+    "id": 110,
+    "ciphertext": "VRQ IQTQDGB CDHQDQH VRQ VDCCLM VC RCBH VRQAD LCMAVACTM ETVAB ZEDVRQD TCVAYQ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nVRQ IQTQDGB CDHQDQH VRQ VDCCLM VC RCBH VRQAD LCMAVACTM ETVAB ZEDVRQD TCVAYQ",
+    "answer": "THE GENERAL ORDERED THE TROOPS TO HOLD THEIR POSITIONS UNTIL FURTHER NOTICE",
+    "method": "Affine a=9 b=6",
+    "lang": "en"
+  },
+  {
+    "id": 111,
+    "ciphertext": "KNX ZRXTTS FZRE IN KNKLN JNHYC WRTZQVY YVUCUPLM SE HUN CUGN OCGLO",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nKNX ZRXTTS FZRE IN KNKLN JNHYC WRTZQVY YVUCUPLM SE HUN CUGN OCGLO",
+    "answer": "THE SIGNAL WILL BE THREE SHORT FLASHES FOLLOWED BY ONE LONG FLASH",
+    "method": "Vigenere key=RGTHJ",
+    "lang": "en"
+  },
+  {
+    "id": 112,
+    "ciphertext": "QDV CFIIQQ YVQQCMO NCOJ QKPQ UZZSF KG IBHMMDDG HFKI BCG LJG JIMGEV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nQDV CFIIQQ YVQQCMO NCOJ QKPQ UZZSF KG IBHMMDDG HFKI BCG LJG JIMGEV",
+    "answer": "THE SECRET MEETING WILL TAKE PLACE AT MIDNIGHT NEAR THE OLD BRIDGE",
+    "method": "Beaufort key=JKZU",
+    "lang": "en"
+  },
+  {
+    "id": 113,
+    "ciphertext": "ACETFRAWFTNRFETRTAKHESENOTESTANEOEHEEYENOCMNSRIETTARRSDBREMIREAV",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nACETFRAWFTNRFETRTAKHESENOTESTANEOEHEEYENOCMNSRIETTARRSDBREMIREAV",
+    "answer": "ATTACK THE EASTERN FORTRESS AT DAWN BEFORE THE ENEMY REINFORCEMENTS ARRIVE",
+    "method": "RailFence rails=3",
+    "lang": "en"
+  },
+  {
+    "id": 114,
+    "ciphertext": "FRQ RIYYQT FDQPEUDQ IE AUDIQY AQTQPFR FRQ PTXIQTF WPC FDQQ IT FRQ BPKKQO",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nFRQ RIYYQT FDQPEUDQ IE AUDIQY AQTQPFR FRQ PTXIQTF WPC FDQQ IT FRQ BPKKQO",
+    "answer": "THE HIDDEN TREASURE IS BURIED BENEATH THE ANCIENT OAK TREE IN THE VALLEY",
+    "method": "Substitution",
+    "lang": "en"
+  },
+  {
+    "id": 115,
+    "ciphertext": "... . -.-. ..- .-. . / - .... . / -- . ... ... .- --. . / .- -. -.. / -.. . ... - .-. --- -.-- / - .... . / -.- . -.-- / .- ..-. - . .-. / .-. . .- -.. .. -. --. / - .... .. ... / .. -- .--. --- .-. - .- -. - / .-.. . - - . .-.",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n... . -.-. ..- .-. . / - .... . / -- . ... ... .- --. . / .- -. -.. / -.. . ... - .-. --- -.-- / - .... . / -.- . -.-- / .- ..-. - . .-. / .-. . .- -.. .. -. --. / - .... .. ... / .. -- .--. --- .-. - .- -. - / .-.. . - - . .-.",
+    "answer": "SECURE THE MESSAGE AND DESTROY THE KEY AFTER READING THIS IMPORTANT LETTER",
+    "method": "Morse",
+    "lang": "en"
+  },
+  {
+    "id": 116,
+    "ciphertext": "BABBA AABAA ABBAA BABAA BAABA BAABB BAAAB AABAA BAABB BAAAB AABAA AAAAA BAABB BAABB ABBBA BAABB AABBB AABAA ABBAA ABBBA BABAA ABBAB BAABB AAAAA ABAAA ABBAB BAABA AAAAB AABAA AABAB ABBBA BAAAB AABAA BAABB AABBB AABAA AAAAA BAAAB ABBAA BBAAA AAABA ABABB ABBBA BAABA AABAA BAABA ABAAA ABBAB ABBBA ABBAB ABBBA BABAA BAAAB AAABA AAAAA ABBAA ABBBB ",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nBABBA AABAA ABBAA BABAA BAABA BAABB BAAAB AABAA BAABB BAAAB AABAA AAAAA BAABB BAABB ABBBA BAABB AABBB AABAA ABBAA ABBBA BABAA ABBAB BAABB AAAAA ABAAA ABBAB BAABA AAAAB AABAA AABAB ABBBA BAAAB AABAA BAABB AABBB AABAA AAAAA BAAAB ABBAA BBAAA AAABA ABABB ABBBA BAABA AABAA BAABA ABAAA ABBAB ABBBA ABBAB ABBBA BABAA BAAAB AAABA AAAAA ABBAA ABBBB ",
+    "answer": "WE MUST RETREAT TO THE MOUNTAINS BEFORE THE ARMY CLOSES IN ON OUR CAMP",
+    "method": "Bacon",
+    "lang": "en"
+  },
+  {
+    "id": 117,
+    "ciphertext": "VEhFIENPVVJJRVIgV0lMTCBDQVJSWSBUSEUgRU5DUllQVEVEIE9SREVSUyBUSFJPVUdIIFRIRSBOT1JUSEVSTiBQQVNT",
+    "question": "Decrypt the following classical cipher and give the plaintext.\nVEhFIENPVVJJRVIgV0lMTCBDQVJSWSBUSEUgRU5DUllQVEVEIE9SREVSUyBUSFJPVUdIIFRIRSBOT1JUSEVSTiBQQVNT",
+    "answer": "THE COURIER WILL CARRY THE ENCRYPTED ORDERS THROUGH THE NORTHERN PASS",
+    "method": "Base64",
+    "lang": "en"
+  },
+  {
+    "id": 118,
+    "ciphertext": "4d45455420544845204147454e542041542054484520545241494e2053544154494f4e20574954482054484520424c5545205355495443415345204154204e4f4f4e",
+    "question": "Decrypt the following classical cipher and give the plaintext.\n4d45455420544845204147454e542041542054484520545241494e2053544154494f4e20574954482054484520424c5545205355495443415345204154204e4f4f4e",
+    "answer": "MEET THE AGENT AT THE TRAIN STATION WITH THE BLUE SUITCASE AT NOON",
+    "method": "Hex",
+    "lang": "en"
+  },
+  {
+    "id": 119,
+    "ciphertext": "gsv erxglib droo yvolmt gl gslhv dsl ivnzrm kzgrvmg zmw pvvk gsvri xllo",
+    "question": "Decrypt the following classical cipher and give the plaintext.\ngsv erxglib droo yvolmt gl gslhv dsl ivnzrm kzgrvmg zmw pvvk gsvri xllo",
+    "answer": "THE VICTORY WILL BELONG TO THOSE WHO REMAIN PATIENT AND KEEP THEIR COOL",
+    "method": "Atbash lowercase",
+    "lang": "en"
+  }
+]

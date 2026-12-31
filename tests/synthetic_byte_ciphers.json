@@ -1,0 +1,102 @@
+[
+  {
+    "method": "RailFence",
+    "answer": "队长，龙舟训练视频里我们前后桨总差半拍。船尾几个人说逆风时听不到口令，鼓手愿意试试把鼓架抬高，好让后排看见他的手势。",
+    "b64": "6Yyu6ZGQ5Y2w5IaQ5YyE6JOr6JK75Zi86eithqKI5OWOu7eL4+W+qrqA6eWssI+86ea/la+85umYva6O5+SWi4qf776f56eR5ruN5oCu5oC55bi66aO25Iij77yL5q+V6Z6s76Wp5pyB54m/6b+ZiLvo6YysiaHm5YqCiIfk6LSOl7jl5KSTiYTo5oq2irzl5Y6Lp5rm44KV6IOH5aiN6KCv5o275o+K5oyQ6ISA"
+  },
+  {
+    "method": "Columnar",
+    "answer": "队长，龙舟训练视频里我们前后桨总差半拍。船尾几个人说逆风时听不到口令，鼓手愿意试试把鼓架抬高，好让后排看见他的手势。",
+    "b64": "6YyI54aH5I2h5YqA5aC66Y6Q5aO85r+v5pOK772Q54Ga5YKY75mu6JGI5Y6A5Y2I5aqv6ba45aS85o+v6bar5amO6JaJ45+86K2n6ZGJ5ruN47mH5LSj5Y2P75OE6JW85pil5ZKn54uA6b++6IOi5qyQ5q6L6L646IaX5LC76YuE6Iqe6Yyu5ou75r+V6Z+76Yy75ai35oKw5LqA5qyI5IyJ5pWK5qy86I6c5ISK"
+  },
+  {
+    "method": "Affine",
+    "answer": "队长，龙舟训练视频里我们前后桨总差半拍。船尾几个人说逆风时听不到口令，鼓手愿意试试把鼓架抬高，好让后排看见他的手势。",
+    "b64": "FYCjFXFDMzREFT6FEDCjEO7pCy8XEMsmFbJdFStEBjBd/C/kATVJAVhOBq3QBggvARvuAUk6Bj9J9wgSEDAlAfg+ASuo/CDa/CoqEPMMFQgmFbdOBnsWAVjk/CBJATD4AVO3/C+8MzREFTRnBjU/BhxDBhxTEPNxEPNxBjo6FTRnBp4WBjrkFd+AMzREAcE5EO7VAVhOBk5iC5Q/EMsN/C92C4ocBjU/ATpD9wgS"
+  },
+  {
+    "method": "Vigenere",
+    "answer": "队长，龙舟训练视频里我们前后桨总差半拍。船尾几个人说逆风时听不到口令，鼓手愿意试试把鼓架抬高，好让后排看见他的手势。",
+    "b64": "6viZSpYf6R2NSbj66eiZSa8N4RyESKHn6gKLSojs4OmSRLUN5umHRpHu4AKpRnoc5heoRo7q4OyOQ3rj6eizRrEe3+ihRLIL5Rq0SbAU4+GHSZ3v5/ewRpEM3hmORYIR5u+dRbwE6R2NSbb05+mFR4Uf4OWQSKn26Q+PR4vq4x2URpgX5+qmSqz46R2NRZ8e6Q6jRpHu4O+TR5bs6Qd7Rbz24fuFRoPs5uq5RIHi"
+  },
+  {
+    "method": "RailFence",
+    "answer": "各位同学请注意，期末考试将于下周一上午九点在第三教学楼举行，请提前十五分钟到场并携带学生证和黑色签字笔。",
+    "b64": "5ejm5eTn5ujl6ebo55Cmr4yclbCouJ2CiZW+oZCJhpK2kJ+vsq2ChK23vJ+vhpGAubm4mbiMj42In7m6lIGJvoDk5ebv5ujk5eTk5eTl5O/m5eXl5eXn5ejl472Ms4+cg7qLuIicrK28vLeNlIi6uKaSka2UjZCohKuAjriKjaispqWMr4G6sJymrYy7l6zl5ujk5efm6OTl5enn"
+  },
+  {
+    "method": "Columnar",
+    "answer": "各位同学请注意，期末考试将于下周一上午九点在第三教学楼举行，请提前十五分钟到场并携带学生证和黑色签字笔。",
+    "b64": "hJDoqLzmg7DkqLjkuazmprjvt4nkhojluq3ojInllOSMr+aMnOiGuOSKueWslea+vOaNuumwueWmr+myrePlja3mj5zolbrlgI3nqLjlvKHokI3ln5zmppTlka3ngpDlprPvn4DljpHkiILnia3kjK/lgYjlupDln5Lovqy95beE5quv5Iu45Z2c5Jml6IyP5ZSS5ba454G755eA"
+  },
+  {
+    "method": "Affine",
+    "answer": "各位同学请注意，期末考试将于下周一上午九点在第三教学楼举行，请提前十五分钟到场并携带学生证和黑色签字笔。",
+    "b64": "Jyq+Hr8PJyoGJy/wQkGJMGUCML4hgbYGMJaxMJYdQpq1QkFXJ0rQHqQYHpL9JzMCHpKaHpL0Jw/iHpufOaybJ5YCOSYmHpLrMFd7Jy/wMOe2HpLIQsMGgbYGQkGJMCEqJ+sPJw+jHqROJ+LQSzyxJ+JKJ5akJ5uAMCqkJ5LwJy/wOU6xQkGjJzwGS60zQutcOS/IJy9pOSZOFZqs"
+  },
+  {
+    "method": "Vigenere",
+    "answer": "各位同学请注意，期末考试将于下周一上午九点在第三教学楼举行，请提前十五分钟到场并携带学生证和黑色签字笔。",
+    "b64": "8a9JG8msqseYBHLd9M58Hb/Hq7ubDoHD8rtkHajKrbePB3TM8c9LG8atqe+XBFbf8NdFG8SpqsSUA37U86F+HKjHrOO4A33A8rReHLnFq9zIA3319MBRJsirrebDBVTH8ahSHJmgqfGgBE299bFkHJTPqtPGBH7t8q9/HMTFquSyBlnW9M5GHJ6rrvKdB07p88yDHLm2rOOgAkW5"
+  },
+  {
+    "method": "RailFence",
+    "answer": "会议纪要：本次讨论确定了新产品的发布时间表和市场营销方案，技术组负责完成压力测试，运营组准备宣传材料。",
+    "b64": "5K6q75yh6KGa5rqB5bi26JKC6JS574qv6LSM5YqL77+l5aSj5paCvOiuuuiBvOasrOiorueuruSGluSnk+eEj+WDl+m0oeWMuOW6kOmAluaIvOaAnOeEtOijruaQjuWbteiVvOiQkOeEh+WHruSgneaZgJrnpprmrrrlurDlmpHml6jlnKXmoYzmu5/liIvmr4zou4blvJDj"
+  },
+  {
+    "method": "Columnar",
+    "answer": "会议纪要：本次讨论确定了新产品的发布时间表和市场营销方案，技术组负责完成压力测试，运营组准备宣传材料。",
+    "b64": "mrrvrK7nmpblhLjpqLjogKHmr7TlkIrojJDlh7zmgq7omqzorrrkgY/mtJLlpZbvgLvojI7mlb/nhq7mmbzngZzouq7mp5rltqHlupTmjJzoo4jli7zohKTkkIDkrqbmoa7lhrrnkZfojJzpubzmhLTmi7XvkLvlo53j6Kq85qih5LCT5YOX5YKQ5oiK55+u5Zuv6KWH5aCW"
+  },
+  {
+    "method": "Affine",
+    "answer": "会议纪要：本次讨论确定了新产品的发布时间表和市场营销方案，技术组负责完成压力测试，运营组准备宣传材料。",
+    "b64": "ZAwOoDo6ke7+oMKXCQwOgiwcghx3oDrgoDrukXc6czoOZO7igtJYZO7Rc6WXkQ7Ec2mHc9C1guGyr+GUoHfgc5Y8c9CmcyzuoHizr7SIgtLfgncACQw8gh6IgixJkf3EoJRZoJSVczo8ggB4c1otcx4dgqMtoEnDCQw8oDl4oHizkf3Ec/Hic6TxczqVZAxogjt4gtL/VYim"
+  },
+  {
+    "method": "Vigenere",
+    "answer": "会议纪要：本次讨论确定了新产品的发布时间表和市场营销方案，技术组负责完成压力测试，运营组准备宣传材料。",
+    "b64": "cj+ssDwx+YI4a7hJfT+sriov+HQva8BwdjHMry8x93YoZ8xOdBnCrEgq91sPaqxMcxKjrUYG+F9EbKl8diS6rSAP94AQaK6CdhO3sSID+F5HabNQfT+erhgD+GQ9as1MdjexsEIm93YaaZpYcxGdrRge+H0Za8FdfT+esE0T+lgzas1McwqYrTIK93YxZ85odCCiriQc9UgQ"
+  },
+  {
+    "method": "RailFence",
+    "answer": "最近天气转凉，请大家注意添衣保暖。图书馆开放时间调整为早八点至晚十点，自习座位需要提前通过系统预约。",
+    "b64": "5oeo45S65bqN55zlibPmloDmvrjmmo3lp4nphLqArO/mhJqCgObkl5mBoOTlgKKm6L28to/m5byXtKnm57m9kJrp47/ojK7mnZvltpXls4LkjY/on4CRlOjlt7++hunmhYe5qunmv7uC5bCvp7vk5KaXg6vo74ecgYfnpOa3pOijuem0sOe5vOiApue7qeWhpuiCjOiz"
+  },
+  {
+    "method": "Columnar",
+    "answer": "最近天气转凉，请大家注意添衣保暖。图书馆开放时间调整为早八点至晚十点，自习座位需要提前通过系统预约。",
+    "b64": "6Km977eu5ru/476m5raw5KmC5oG85Kec5o2/54SAgKToia/lqLfklpvpgJfotJfns43vqrrpgYnou6Lj5pGw5Yyk5o+h5oK55b6X5rqF6JqC6KC96JCA55+6v+asvOW2hOidgOSGlOmDuOW5meeMueSAj+mHu+eCnOWUh+ins+ajmuWmvOa0learh+W5h+WNpuWas+mm"
+  },
+  {
+    "method": "Affine",
+    "answer": "最近天气转凉，请大家注意添衣保暖。图书馆开放时间调整为早八点至晚十点，自习座位需要提前通过系统预约。",
+    "b64": "z71x+ZzWumXOz2EV+XINugQujF1t+Uz0umWkujffz6C5z8Wsz/RI+SZQpZzSz5M/kHGbuqiHpR6PDo/vul1xzxWHz1TfDlS1+WGwzyq1pQkzz1TOutr45Jse+QSgz36TuoKG5JsejF1t+QTjpR4RujOkpXKCDr1x+Y+Gz6zBui6CDnGT+ZwE5KBI5Ej8DjvF5DOPkHGb"
+  },
+  {
+    "method": "Vigenere",
+    "answer": "最近天气转凉，请大家注意添衣保暖。图书馆开放时间调整为早八点至晚十点，自习座位需要提前通过系统预约。",
+    "b64": "r0Dm1Ig1S5ByihaAsWES0VAtVahVjBWjrkgN0XdaTJ9xiup7r1sh1GpHSqtmigCCrCTo0WRiSqVvjQxyrmDm0l1iTIN/jf2gsVTp0l5YSqSDiv2VrikR00tdTnN8iv+GrjHn00tdVahVjO2WrV0G0YNLSqlWjQJssUrn0lg0S3VWjeaGsWPt03xfTadojQhwsF4Mz0km"
+  },
+  {
+    "method": "RailFence",
+    "answer": " rew: 数据安全法要求对重要数据实行分级分类保护，任何单位和个人不得非法收集、使用、加工、传输他人个人信息。",
+    "b64": "II2V6Y2G5LuN5LOB5by65nLmrrPouYfmrojnu7/ku73lurjmlYDkgYrkoLrkoYFlsOXmpq+NsOXlurGdjOTkkrqNnubjvYCggejkuL+vd5WuqIHl6JWujKfn5ry9lYzk5Z2Uhr/j5YC+lqrk4zrmiYXmgqbmnqHlhorvlY3kqr7ptpvnqLfjk7vkuoAg5bGB6Iik5biX6ZSl5LqC"
+  },
+  {
+    "method": "Columnar",
+    "answer": " rew: 数据安全法要求对重要数据实行分级分类保护，任何单位和个人不得非法收集、使用、加工、传输他人个人信息。",
+    "b64": "cuauheiCh+auoeeGv++7jeWquOmVm+SoiuOgu+S6gSAgjeWVsemBjeiGiOSku+WNuOSXs+mBlOWlvOS6uuaCOuaJs+a5puaeiOW7iuSVveS6vua2gOeBt+STuuShgGWV5aim5Y2V5Yy655285JWS5I2d5oa946CA6Ja45K93sK7mga/osK7lp7HmjL3kjLrlnpTjv4Dlgb7kqr/j"
+  },
+  {
+    "method": "Affine",
+    "answer": " rew: 数据安全法要求对重要数据实行分级分类保护，任何单位和个人不得非法收集、使用、加工、传输他人个人信息。",
+    "b64": "/csIFoP9l9htl2BPiE8kiOj1l5rYtdesl3y7iF70xAZgtdesl9htl2BPiE9ftYxRiBX3pgPmiBX3pnwSeU5QlzO5HiFReRISeTDYiGDYeTBgiKtReeUTeQMDeeVgiD/2xFBfl5rYl8nHxDL3ap2seTBOpsn1ap2siDN9iNbIap2seSF9tT+6eRLneQMDeeUTeQMDeU6Ml6xeap27"
+  },
+  {
+    "method": "Vigenere",
+    "answer": " rew: 数据安全法要求对重要数据实行分级分类保护，任何单位和个人不得非法收集、使用、加工、传输他人个人信息。",
+    "b64": "rKWbl8ZTHLU8GcPOceG/BRHbHNMhG9yhcuS4BTvsH6cZG9yhcsjmBhnhG84qG9escbu8B0baG6gSGufbcPLTBhbXJdwYF/HbcPDLBRnIGt0ZGMiscOvgBEbtGtgZGPS3ddDUBj/IHLRCHNGmb7O3BEnyHbQ0Frahcb3WBUPYGaANF/LAdPHJBEfJGtpGF+7KcO3wBEvUHKE7Frai"
+  }
+]
