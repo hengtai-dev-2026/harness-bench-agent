@@ -1,0 +1,20 @@
+# Build artifacts & caches
+build_tmp/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local diagnostic / run logs (may contain temporary run IDs or local paths)
+diag/
+dsh_diag/
+tests/resume_log.txt
+tests/rerun_start.txt
+tests/read_score.py
+*.jsonl
+
+# Credentials / local secrets (never commit)
+*.pem
+*.key
+.env
+*credentials*
